@@ -1,5 +1,5 @@
 {
-  "name": "grid-lanes-polyfill",
+  "name": "@gregdev/grid-lanes-polyfill",
   "version": "1.1.1",
   "description": "A polyfill for CSS Grid Lanes (display: grid-lanes), the masonry/waterfall layout from CSS Grid Layout Module Level 3.",
   "keywords": [
@@ -10,22 +10,25 @@
     "polyfill",
     "waterfall"
   ],
+  "homepage": "https://github.com/gregdev/grid-lanes-polyfill#readme",
+  "bugs": "https://github.com/gregdev/grid-lanes-polyfill/issues",
   "license": "MIT",
   "author": "ninjamar",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ninjamar/grid-lanes-polyfill.git"
+    "url": "git+https://github.com/gregdev/grid-lanes-polyfill.git"
   },
-  "homepage": "https://github.com/ninjamar/grid-lanes-polyfill#readme",
-  "bugs": "https://github.com/ninjamar/grid-lanes-polyfill/issues",
-  "type": "module",
-  "main": "grid-lanes-polyfill.js",
-  "exports": "./grid-lanes-polyfill.js",
   "files": [
     "grid-lanes-polyfill.js",
     "README.md",
     "LICENSE"
   ],
+  "type": "module",
+  "main": "grid-lanes-polyfill.js",
+  "exports": "./grid-lanes-polyfill.js",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "playwright test",
     "fmt": "oxfmt",
