@@ -1059,5 +1059,5 @@ export default {
   init,
   apply,
   GridLanesLayout,
-  version: "1.1.1",
+  version: "1.1.2",
 };
